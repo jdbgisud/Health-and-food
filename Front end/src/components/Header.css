@@ -1,0 +1,245 @@
+.header {
+  background: #C2A8FF;
+  border-radius: 50px;
+  box-shadow: 0 4px 4px 5px rgba(0, 0, 0, 0.25);
+  margin: 39px 118px 0;
+  padding: 0 24px;
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  max-width: 1204px;
+  margin: 0 auto;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header__brand {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1.21;
+  background: linear-gradient(90deg, #00A6FF 0%, #7B00FF 50%, #FF0090 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header__nav-link {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.header__nav-link:hover {
+  opacity: 0.9;
+}
+
+.header__nav-link--active {
+  color: #5500ff !important;
+  font-weight: 500;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.header__cart {
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+}
+
+.header__cart-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: #ff4444;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__profile-btn {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #FFFFFF;
+  text-decoration: none;
+  background: linear-gradient(135deg, #61C8FF 0%, #7B00FF 50%, #FF46AF 100%);
+  padding: 12px 28px;
+  border-radius: 50px;
+  transition: opacity 0.2s;
+}
+
+.header__profile-btn:hover {
+  opacity: 0.95;
+}
+
+.header__profile-btn--active {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+}
+
+.header__logout-btn {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: opacity 0.2s, background 0.2s;
+}
+
+.header__logout-btn:hover {
+  opacity: 0.95;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .header {
+    margin: 24px 24px 0;
+  }
+
+  .header__nav {
+    gap: 24px;
+  }
+
+  .header__brand {
+    font-size: 26px;
+  }
+
+  .header__nav-link {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    margin: 16px 16px 0;
+    border-radius: 24px;
+    padding: 0 16px;
+  }
+
+  .header__inner {
+    height: auto;
+    min-height: 64px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
+  .header__logo svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .header__brand {
+    font-size: 20px;
+  }
+
+  .header__nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 16px;
+    padding: 8px 0;
+  }
+
+  .header__nav-link {
+    font-size: 16px;
+  }
+
+  .header__profile-btn {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+
+  .header__logout-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .header__cart svg {
+    width: 36px;
+    height: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    margin: 12px 12px 0;
+    border-radius: 20px;
+  }
+
+  .header__inner {
+    height: auto;
+    min-height: 56px;
+    padding: 8px 0;
+  }
+
+  .header__logo {
+    gap: 8px;
+  }
+
+  .header__logo svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .header__brand {
+    font-size: 14px;
+  }
+
+  .header__nav {
+    gap: 8px;
+    padding: 6px 0;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .header__nav-link {
+    font-size: 13px;
+  }
+
+  .header__profile-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .header__logout-btn {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
